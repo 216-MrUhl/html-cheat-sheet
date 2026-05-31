@@ -1,0 +1,20 @@
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #2C3E50;
+  padding: 6px 10px;
+}
+
+th {
+  background-color: #f0e6d6;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #FAF3E7;
+  color: #2E2E2E;
+  padding-left: 60px;
+  padding-top: 40px;
+}

@@ -1,0 +1,47 @@
+<html>
+<head>
+    <title>May 28, 2026 Cheatsheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>May 28, 2026 Cheatsheet</h1>
+    <p>A chart of the five most frequently used HTML tags (source: ChatGPT, OpenAI).</p>
+    
+    <table>
+        <thead>       
+            <tr>
+                <th>tag</th>
+                <th>identity</th>
+                <th>purpose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;html&gt;</td>
+                <td>Root container of an HTML document.</td>      
+                <td>Contains all HTML content on the page.</td>
+            </tr>
+            <tr>
+                <td>&lt;head&gt;</td>
+                <td>Metadata section of the document.</td>      
+                <td>Holds information about the page (not shown on the page itself).</td>
+            </tr>
+            <tr>
+                <td>&lt;body&gt;</td>
+                <td>Visible content container.</td>      
+                <td>Contains everything the user actually sees on the webpage (text, images, links, tables, etc.).</td>
+            </tr>
+            <tr>
+                <td>&lt;a&gt;</td>
+                <td>Anchor (link element).</td>      
+                <td>Creates clickable hyperlinks to other pages, files, or sections of a page.</td>
+            </tr>
+            <tr>
+                <td>&lt;p&gt;</td>
+                <td>Paragraph element.</td>      
+                <td>Defines blocks of text as paragraphs for readable formatting.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
